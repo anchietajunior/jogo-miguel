@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certo ou Errado?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="tela-inicial" id="tela-inicial">
+        <div class="tela-inicial-card">
+            <h1 class="tela-inicial-titulo">Certo ou Errado? <span class="titulo-emoji" aria-hidden="true">🤔</span></h1>
+            <p class="tela-inicial-subtitulo">O jogo das atitudes!</p>
+
+            <div class="instrucoes">
+                <h2>Como jogar</h2>
+                <ul>
+                    <li><span class="instrucao-icone">🖼️</span> Veja a cena na tela</li>
+                    <li><span class="instrucao-icone">🤓</span> Pense: essa atitude é <strong>certa</strong> ou <strong>errada</strong>?</li>
+                    <li><span class="instrucao-icone">👆</span> Toque no botão da sua resposta</li>
+                    <li><span class="instrucao-icone">🎊</span> Acerte e ganhe uma chuva de confetes!</li>
+                </ul>
+            </div>
+
+            <button class="btn btn-iniciar" id="btn-iniciar">▶ Iniciar</button>
+        </div>
+    </section>
+
+    <main class="container" id="tela-jogo" hidden>
+        <h1>O que você acha dessa atitude?</h1>
+
+        <div class="imagem-wrapper">
+            <img src="imgs/01.png" alt="Cena para julgar" id="imagem-jogo">
+        </div>
+
+        <div class="botoes">
+            <button class="btn btn-certo" data-resposta="certo">CERTO</button>
+            <button class="btn btn-errado" data-resposta="errado">ERRADO</button>
+        </div>
+    </main>
+
+    <section class="tela-inicial tela-final" id="tela-final" hidden>
+        <div class="tela-inicial-card">
+            <h1 class="tela-inicial-titulo">Parabéns!</h1>
+            <p class="mensagem-final" id="mensagem-final"></p>
+
+            <button class="btn btn-iniciar" id="btn-jogar-novamente">🔄 Jogar Novamente</button>
+        </div>
+    </section>
+
+    <div class="confetti-container" id="confetti-container" aria-hidden="true"></div>
+
+    <div class="modal-overlay" id="modal" hidden>
+        <div class="modal">
+            <p class="modal-mensagem" id="modal-mensagem"></p>
+            <button class="btn btn-fechar" id="btn-fechar">Continuar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
